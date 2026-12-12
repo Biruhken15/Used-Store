@@ -2,7 +2,7 @@
 
 UsedStore is a SaaS platform that enables individuals and businesses to create their own online stores, manage used products, track inventory, and sell products through an integrated e-commerce system.
 
-## 🚀 Key Features
+## Key Features
 
 - **Store Management:** Create and manage personalized online stores.
 - **Product Management:** Add, update, delete, and organize used products.
@@ -13,7 +13,7 @@ UsedStore is a SaaS platform that enables individuals and businesses to create t
 - **Form Validation:** Reliable data validation using Zod and React Hook Form.
 - **Responsive Design:** Accessible storefront and dashboard across devices.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Frontend & Backend:** Next.js 15 (App Router)
 - **Language:** TypeScript
@@ -67,7 +67,7 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## 📌 Project Goal
+##  Project Goal
 
 To make online selling easier by providing individuals and businesses with the tools to establish digital stores, manage used products and inventory, and accept online payments.
 
